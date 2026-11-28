@@ -82,5 +82,3 @@ The app creates `data/campuskart.db` automatically on first run.
 
 Stop Streamlit, then delete `data/campuskart.db`. The database and demo records will be recreated on the next launch.
 
-=======
-
