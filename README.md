@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # CampusKart – Local Prototype
 
 A lightweight, from-scratch CampusKart prototype aligned with the project concept:
@@ -88,6 +87,4 @@ Stop Streamlit, then delete `data/campuskart.db`. The database and demo records 
 Gayathri T
 Tharun D
 =======
-# CampusKart
-**CampusKart** is an AI-based, blockchain-supported campus-exclusive textbook lending platform that enables students to lend, borrow, rent, exchange, and purchase textbooks within their college community. It integrates AI-powered semantic search for smarter book discovery and blockchain-based transaction tracking for transparency and trust.
->>>>>>> 42f4fc3b2671dff9ec18cc947afeb57f34baf1ad
+
