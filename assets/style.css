@@ -1,0 +1,92 @@
+.stApp {
+  background: #080322;
+}
+.block-container {
+  padding-top: 1.5rem;
+  max-width: 1200px;
+}
+.hero {
+  background: linear-gradient(125deg, #35216d, #180347);
+  color: rgb(225, 225, 13);
+  padding: 2rem 2.2rem;
+  border-radius: 22px;
+  margin-bottom: 1.5rem;
+}
+.brand {
+  font-size: 2.25rem;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+.tagline {
+  font-size: 1.05rem;
+  opacity: 0.92;
+  margin-top: 0.15rem;
+}
+.hero-copy {
+  opacity: 0.88;
+  margin: 0.8rem 0 0;
+}
+.book-card {
+  background: rgb(12, 0, 0);
+  border: 1px solid #8de3db;
+  border-radius: 15px;
+  padding: 1rem;
+  min-height: 180px;
+  box-shadow: 0 4px 16px rgba(48, 29, 94, 0.04);
+}
+.book-card p {
+  color: #592cd4;
+  margin-bottom: 0.45rem;
+}
+.book-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+[data-testid="stMetric"] {
+  background: rgb(98, 156, 198);
+  border: 1px solid #e9e3f6;
+  padding: 1rem;
+  border-radius: 14px;
+}
+.stButton button[kind="primary"],
+.stFormSubmitButton button {
+  background: #5b3a9d;
+  border-color: #5b3a9d;
+  color: white;
+}
+h1,
+h2,
+h3 {
+  color: #2f2250;
+}
+
+.book-card {
+  background: rgb(220, 223, 149);
+  border: 1px solid #e5def5;
+  padding: 20px;
+  border-radius: 16px;
+  min-height: 180px;
+  margin-bottom: 15px;
+  box-shadow: 0 3px 12px rgba(53, 33, 109, 0.06);
+  color: #35216d;
+}
+
+.book-card b {
+  font-size: 16px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.book-card p {
+  color: #0eade7;
+  margin-bottom: 8px;
+}
+
+.book-card small {
+  color: #7353b7;
+}
+
+.book-icon {
+  font-size: 30px;
+  margin-bottom: 12px;
+}
